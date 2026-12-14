@@ -18,7 +18,7 @@ Diseño y construyo sistemas ERP sobre Odoo: arquitectura y módulos a medida, m
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/es-globe.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/es-globe-light.png"><img alt="Localización multipaís: Facturación electrónica y reportes tributarios para Colombia, Perú, Chile y Argentina." src="./assets/cards/es-globe.png" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/es-globe.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/es-globe-light.png"><img alt="Localización multipaís: Facturación electrónica y reportes tributarios para Colombia, Perú, Chile, Argentina y España." src="./assets/cards/es-globe.png" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/es-cart.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/es-cart-light.png"><img alt="E-commerce: Shopify, WooCommerce y Mercado Libre sincronizados con Odoo: catálogo, inventario, pedidos y facturación." src="./assets/cards/es-cart.png" width="49%"></picture>
 </p>
 
@@ -62,7 +62,7 @@ I design and build ERP systems on Odoo — architecture and custom modules, vers
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/en-globe.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/en-globe-light.png"><img alt="Multi-country localization: Electronic invoicing and tax reporting for Colombia, Peru, Chile and Argentina." src="./assets/cards/en-globe.png" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/en-globe.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/en-globe-light.png"><img alt="Multi-country localization: Electronic invoicing and tax reporting for Colombia, Peru, Chile, Argentina and Spain." src="./assets/cards/en-globe.png" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/en-cart.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/en-cart-light.png"><img alt="E-commerce: Shopify, WooCommerce and Mercado Libre synchronized with Odoo: catalog, stock, orders and invoicing." src="./assets/cards/en-cart.png" width="49%"></picture>
 </p>
 
