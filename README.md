@@ -35,6 +35,12 @@ Diseño y construyo sistemas ERP sobre Odoo: arquitectura y módulos a medida, m
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/separator.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/separator-light.png"><img alt="" src="./assets/cards/separator.png" width="100%"></picture>
 
+### Toda la suite de Odoo
+
+Contabilidad y finanzas · Ventas y CRM · Compras · Inventario y logística · Fabricación (MRP) · Punto de venta · RR. HH. y nómina · Proyectos y partes de horas · Website y eCommerce · Helpdesk · Suscripciones · Documentos y firma · Studio · Reportes QWeb y tableros
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/separator.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/separator-light.png"><img alt="" src="./assets/cards/separator.png" width="100%"></picture>
+
 ### Entorno técnico
 
 Odoo Community & Enterprise · Python · PostgreSQL · JavaScript · OWL / QWeb · Docker · Linux · GitHub Actions · CI/CD · n8n · Odoo.sh
@@ -76,6 +82,12 @@ I design and build ERP systems on Odoo — architecture and custom modules, vers
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/en-terminal.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/en-terminal-light.png"><img alt="DevOps &amp; delivery: CI/CD pipelines, Docker, self-hosted environments, testing and controlled deployments." src="./assets/cards/en-terminal.png" width="49%"></picture>
 </p>
 
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/separator.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/separator-light.png"><img alt="" src="./assets/cards/separator.png" width="100%"></picture>
+
+#### The whole Odoo suite
+
+Accounting & finance · Sales & CRM · Purchase · Inventory & logistics · Manufacturing (MRP) · Point of Sale · HR & payroll · Projects & timesheets · Website & eCommerce · Helpdesk · Subscriptions · Documents & Sign · Studio · QWeb reports & dashboards
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/separator.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/separator-light.png"><img alt="" src="./assets/cards/separator.png" width="100%"></picture>
 
