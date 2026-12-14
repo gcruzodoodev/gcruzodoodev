@@ -35,17 +35,6 @@ Diseño y construyo sistemas ERP sobre Odoo: arquitectura y módulos a medida, m
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/separator.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/separator-light.png"><img alt="" src="./assets/cards/separator.png" width="100%"></picture>
 
-### Trabajo reciente
-
-Mi trabajo con clientes y productos vive en repositorios privados. En pocas palabras:
-
-- **Odoo 20 desde el inicio** — migré mi propia plataforma y su suite de módulos de Odoo 17 a Odoo 20, y la puse en producción a menos de tres meses del lanzamiento.
-- **De Odoo.sh a servidor propio** — pasé el ERP de una empresa de Odoo.sh a Odoo Community autoalojado, con servidor propio, entorno de pruebas y flujo de despliegue.
-- **Mi propia plataforma de despliegue** — un panel al estilo de Odoo.sh para construir ramas y levantar entornos en infraestructura propia, con CI/CD.
-- **Apps complementarias** — registro de asistencia con NFC y una app web de gastos que funciona sin conexión, ambas conectadas a Odoo.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/separator.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/separator-light.png"><img alt="" src="./assets/cards/separator.png" width="100%"></picture>
-
 ### Entorno técnico
 
 Odoo Community & Enterprise · Python · PostgreSQL · JavaScript · OWL / QWeb · Docker · Linux · GitHub Actions · CI/CD · n8n · Odoo.sh
@@ -87,17 +76,6 @@ I design and build ERP systems on Odoo — architecture and custom modules, vers
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/en-terminal.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/en-terminal-light.png"><img alt="DevOps &amp; delivery: CI/CD pipelines, Docker, self-hosted environments, testing and controlled deployments." src="./assets/cards/en-terminal.png" width="49%"></picture>
 </p>
 
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/separator.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/separator-light.png"><img alt="" src="./assets/cards/separator.png" width="100%"></picture>
-
-#### Recent work
-
-My client and product work lives in private repositories, so here it is in plain words:
-
-- **Odoo 20, early** — ported my own production platform and its addon suite from Odoo 17 to Odoo 20 and cut it over within three months of the release.
-- **Odoo.sh → self-hosted** — moved a company's ERP from Odoo.sh to self-hosted Odoo Community, with its own server, staging environment and deployment flow.
-- **My own deployment platform** — an Odoo.sh-style panel to build branches and run environments on my own infrastructure, with CI/CD.
-- **Companion apps** — NFC check-ins and an offline-first expense web app, both connected to Odoo.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/separator.png"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/separator-light.png"><img alt="" src="./assets/cards/separator.png" width="100%"></picture>
 
